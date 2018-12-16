@@ -2,8 +2,8 @@ In this page we show the basic lines of the product roadmap.
 
 
 **Current development**
-* * Activity module. CRUD
-* * [Volunteers module](https://github.com/Bespano/SAMS/wiki/Volunteers-area). CRUD
+* * [Activity area](https://github.com/Bespano/SAMS/wiki/Activity-area). 
+* * [Volunteers module](https://github.com/Bespano/SAMS/wiki/Volunteers-area).
 
 **Short term development**
 * Login system
